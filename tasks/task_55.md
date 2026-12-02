@@ -1,4 +1,4 @@
-# Cvičení 54: týdenní teploty
+# Cvičení 55: týdenní teploty
 
 **Cíl:** procvičení práce s jednorozměrným polem
 
